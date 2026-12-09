@@ -31,13 +31,13 @@
                 <mxCell id="v9" parent="v3" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=none;strokeColor=none;strokeWidth=0;" value="" vertex="1">
                     <mxGeometry height="286" width="1" x="59.5" y="1552" as="geometry"/>
                 </mxCell>
-                <mxCell id="e10" edge="1" parent="1" source="v4" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;endSize=12;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#ffffff;exitPerimeter=0;entryPerimeter=0;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;exitX=1;exitY=0.0094;exitDx=0;exitDy=0;entryX=0;entryY=0.0000;entryDx=0;entryDy=0;" target="v5" value="1: startSimulation(airframe)">
+                <mxCell id="e10" edge="1" parent="1" source="v4" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;endSize=12;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#ffffff;exitPerimeter=0;entryPerimeter=0;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;exitX=1;exitY=0.0094;exitDx=0;exitDy=0;entryX=0;entryY=0.0000;entryDx=0;entryDy=0;" target="v5" value="1: startSimulation()">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="e11" edge="1" parent="1" source="v5" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;endSize=12;dashed=1;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#ffffff;exitPerimeter=0;entryPerimeter=0;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;exitX=0;exitY=0.4476;exitDx=0;exitDy=0;entryX=1;entryY=0.0842;entryDx=0;entryDy=0;" target="v4" value="simulation ready">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="e12" edge="1" parent="1" source="v5" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;endSize=12;dashed=1;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#ffffff;exitPerimeter=0;entryPerimeter=0;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;exitX=0;exitY=0.8392;exitDx=0;exitDy=0;entryX=1;entryY=0.1497;entryDx=0;entryDy=0;" target="v4" value="start failed (service), ERROR">
+                <mxCell id="e12" edge="1" parent="1" source="v5" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;endSize=12;dashed=1;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#ffffff;exitPerimeter=0;entryPerimeter=0;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;exitX=0;exitY=0.8392;exitDx=0;exitDy=0;entryX=1;entryY=0.1497;entryDx=0;entryDy=0;" target="v4" value="running, not ready (service named)">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="e13" edge="1" parent="1" source="v4" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;endSize=12;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#ffffff;exitPerimeter=0;entryPerimeter=0;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;exitX=1;exitY=0.1965;exitDx=0;exitDy=0;entryX=0;entryY=0.0000;entryDx=0;entryDy=0;" target="v6" value="2: switchAirframe(model)">
@@ -82,10 +82,10 @@
                 <mxCell id="v26" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;strokeColor=#000000;strokeWidth=1.5;width=80;height=34;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=1;" value="alt" vertex="1">
                     <mxGeometry height="216" width="568.0949" x="143" y="236" as="geometry"/>
                 </mxCell>
-                <mxCell id="v27" parent="1" style="text;html=1;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;" value="[all services healthy]" vertex="1">
+                <mxCell id="v27" parent="1" style="text;html=1;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;" value="[ready within 120 s]" vertex="1">
                     <mxGeometry height="28" width="190.1567" x="251" y="239" as="geometry"/>
                 </mxCell>
-                <mxCell id="v28" parent="1" style="text;html=1;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;" value="[a service fails its health check]" vertex="1">
+                <mxCell id="v28" parent="1" style="text;html=1;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;" value="[a service not ready after 120 s]" vertex="1">
                     <mxGeometry height="28" width="280.4987" x="251" y="354" as="geometry"/>
                 </mxCell>
                 <mxCell id="v29" parent="1" style="line;strokeWidth=1.5;dashed=1;html=1;fillColor=none;strokeColor=#000000;" value="" vertex="1">
@@ -264,7 +264,7 @@
                 <mxCell id="e30" edge="1" parent="1" source="v14" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;endSize=12;dashed=1;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#ffffff;exitPerimeter=0;entryPerimeter=0;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;exitX=0;exitY=0.4476;exitDx=0;exitDy=0;entryX=1;entryY=0.7273;entryDx=0;entryDy=0;" target="v8" value="simulation stopped">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="e31" edge="1" parent="1" source="v14" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;endSize=12;dashed=1;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#ffffff;exitPerimeter=0;entryPerimeter=0;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;exitX=0;exitY=0.8392;exitDx=0;exitDy=0;entryX=1;entryY=0.9028;entryDx=0;entryDy=0;" target="v8" value="simulation stopped (forced landing)">
+                <mxCell id="e31" edge="1" parent="1" source="v14" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;endSize=12;dashed=1;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#ffffff;exitPerimeter=0;entryPerimeter=0;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;exitX=0;exitY=0.8392;exitDx=0;exitDy=0;entryX=1;entryY=0.9028;entryDx=0;entryDy=0;" target="v8" value="stopped (drones not landed)">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="v33" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;strokeColor=#000000;strokeWidth=1.5;width=80;height=34;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=1;" value="alt" vertex="1">
@@ -330,10 +330,10 @@
                 <mxCell id="v53" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;strokeColor=#000000;strokeWidth=1.5;width=80;height=34;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=1;" value="alt" vertex="1">
                     <mxGeometry height="216" width="582.0046" x="115" y="1816" as="geometry"/>
                 </mxCell>
-                <mxCell id="v54" parent="1" style="text;html=1;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;" value="[every drone lands]" vertex="1">
+                <mxCell id="v54" parent="1" style="text;html=1;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;" value="[backend answers]" vertex="1">
                     <mxGeometry height="28" width="180.72560000000001" x="251" y="1819" as="geometry"/>
                 </mxCell>
-                <mxCell id="v55" parent="1" style="text;html=1;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;" value="[a drone has not landed after 15 s]" vertex="1">
+                <mxCell id="v55" parent="1" style="text;html=1;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;" value="[backend does not answer]" vertex="1">
                     <mxGeometry height="28" width="307.8848" x="251" y="1934" as="geometry"/>
                 </mxCell>
                 <mxCell id="v56" parent="1" style="line;strokeWidth=1.5;dashed=1;html=1;fillColor=none;strokeColor=#000000;" value="" vertex="1">

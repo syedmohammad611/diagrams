@@ -112,7 +112,7 @@
                 <mxCell id="v36" parent="1" style="text;html=1;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;" value="[bases closer than 50 m]" vertex="1">
                     <mxGeometry height="28" width="225.89660000000003" x="251" y="994" as="geometry"/>
                 </mxCell>
-                <mxCell id="v37" parent="1" style="text;html=1;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;" value="[no acknowledgement after five tries]" vertex="1">
+                <mxCell id="v37" parent="1" style="text;html=1;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Helvetica;fontColor=#000000;fontSize=21;fontStyle=0;" value="[no acknowledgement after three attempts]" vertex="1">
                     <mxGeometry height="28" width="327.7865" x="251" y="1106" as="geometry"/>
                 </mxCell>
                 <mxCell id="v38" parent="1" style="line;strokeWidth=1.5;dashed=1;html=1;fillColor=none;strokeColor=#000000;" value="" vertex="1">

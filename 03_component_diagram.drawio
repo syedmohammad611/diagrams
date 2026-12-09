@@ -43,9 +43,6 @@
                 <mxCell id="Oh6sBllilBP3NYJp15pv-199" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;font style=&quot;font-size: 23px;&quot;&gt;«component»&lt;br&gt;&lt;font style=&quot;&quot;&gt;TelemetryLoggerNode&lt;/font&gt;&lt;/font&gt;&lt;/span&gt;" style="shape=component;align=left;spacingLeft=36;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;fontSize=18;fontFamily=Helvetica;fontColor=#000000;fontStyle=1;" parent="1" vertex="1">
                     <mxGeometry x="121.25" y="550" width="287.5" height="80.5" as="geometry" />
                 </mxCell>
-                <mxCell id="Oh6sBllilBP3NYJp15pv-200" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;font style=&quot;font-size: 23px;&quot;&gt;«component»&lt;br&gt;&lt;font style=&quot;&quot;&gt;offboard&lt;/font&gt;&lt;/font&gt;&lt;/span&gt;" style="shape=component;align=left;spacingLeft=36;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;fontSize=18;fontFamily=Helvetica;fontColor=#000000;fontStyle=1;" parent="1" vertex="1">
-                    <mxGeometry x="459.25" y="550" width="287.5" height="80.5" as="geometry" />
-                </mxCell>
                 <mxCell id="Oh6sBllilBP3NYJp15pv-202" value="&lt;font style=&quot;font-weight: normal; font-size: 23px;&quot;&gt;«component»&lt;br&gt;&lt;font style=&quot;&quot;&gt;rosbridge server&lt;/font&gt;&lt;/font&gt;" style="shape=component;align=left;spacingLeft=36;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;fontSize=18;fontFamily=Helvetica;fontColor=#000000;fontStyle=1;" parent="1" vertex="1">
                     <mxGeometry x="611.25" y="674.375" width="287.5" height="86.25" as="geometry" />
                 </mxCell>

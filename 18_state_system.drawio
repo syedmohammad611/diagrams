@@ -200,7 +200,10 @@
                         <mxPoint y="225" as="sourcePoint" />
                     </mxGeometry>
                 </mxCell>
-            </root>
+            <mxCell id="t_abort_sb" edge="1" parent="RUNNING" source="MissionActive" target="st_standby" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=21;fontColor=#000000;labelBackgroundColor=none;strokeColor=#000000;strokeWidth=1.5;endArrow=block;endFill=1;exitX=0.45;exitY=0;exitDx=0;exitDy=0;entryX=0.793;entryY=1;entryDx=0;entryDy=0;verticalAlign=middle;align=left;spacingBottom=8;spacingLeft=10;spacingRight=10;fontStyle=1;endSize=16;" value="[not armed in 30 s] / landAll()">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="12" y="0" as="offset" /></mxGeometry>
+        </mxCell>
+</root>
         </mxGraphModel>
     </diagram>
 </mxfile>
